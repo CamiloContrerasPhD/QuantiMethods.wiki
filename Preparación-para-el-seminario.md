@@ -38,8 +38,7 @@ Sin embargo, estos seminarios son bastante intensos, pues cubren una gran cantid
 
 Esta una serie de recursos en línea sobre álgebra lineal, teoría de la probabilidad, R y Python en las siguientes páginas que puede elegir en función de su formación y estilo de aprendizaje:
 
-Álgebra lineal
-Teoría de la probabilidad
-Programación en R
-Programación en Python
+[Álgebra lineal](https://github.com/Camilo2015/QuantiMethods/wiki/Recursos-de-Algebra-Lineal)
+[Teoría de la probabilidad](https://github.com/Camilo2015/QuantiMethods/wiki/Recursos-para-Teor%C3%ADa-de-Probabilidad)
+[Introducción a la programación en R](https://github.com/Camilo2015/QuantiMethods/wiki/Recursos-para-programaci%C3%B3n-en-R)
 
