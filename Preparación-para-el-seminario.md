@@ -2,7 +2,7 @@ Los estudiantes que deseen realizar el seminario en Métodos Cuantitativos en el
 
 
 # SESION 1: Introducción al Análisis Multivariante 
-* Tendencias convergente
+* Tendencias convergentes 
 * Análisis Multivariante en términos estadísticos
 * Gestión de Modelos Multivariantes
 * Clasificación de Métodos Multivariantes
@@ -14,22 +14,22 @@ Los estudiantes que deseen realizar el seminario en Métodos Cuantitativos en el
 
 # SESION 2: Técnicas de interdependencia
 
-* Análsis Factorial Exploratorio
-* Análisis de Clúster
+###* Análsis Factorial Exploratorio
+###* Análisis de Clúster
 
 # SESION 3: Técnicas de dependencia - Resultado Métrico
-* Análisis de regresión múltiple
-* ANOVA y MANOVA
+###* Análisis de regresión múltiple
+###* ANOVA y MANOVA
 
 # SESION 4: Técnicas de dependencia - Resultado No Métrico
-* Análisis discriminante
-* Regresión logística
+###* Análisis discriminante
+###* Regresión logística
 
 # SESION 5: Métodos Multivariantes Avanzados
-* Modelos de Ecuaciones Estructurales -SEM (Path Analysis)
-* Análisis Factorial Confirmatorio
-* Aspectos Avanzados en SEM
-* SEM con Mínimos Cuadrados Parciales (Partial Least Squares) PLS-SEM
+###* Modelos de Ecuaciones Estructurales -SEM (Path Analysis)
+###* Análisis Factorial Confirmatorio
+###* Aspectos Avanzados en SEM
+###* SEM con Mínimos Cuadrados Parciales (Partial Least Squares) PLS-SEM
 
 El objetivo de las diferentes sesiones es brindar una base sólida en los métodos estadísticos y de analítica en general. El material impartido servirá de preparación para las exigencias de investigación cuantitativa en el nivel de doctorado, que junto con el manejo de métodos cualitativos, se convierte en una _habilidad sine qua non_ para los académicos contemporáneos. 
 En casi todos los casos las técnicas estadísticas requieren conocimiento en cálculo o algebra matricial. Sin embargo, en gestión nos preguntamos si los estudiantes investigadores en el ramo están en capacidad de comprender y aplicar estas técnicas consicnentes del alcance de cada una de ellas. Este curso ofrece una guía pedagógica aplicada especialmente a gestión, por lo que varios de los aspectos técnicos no son cubiertos en detalle. 
