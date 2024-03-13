@@ -25,7 +25,7 @@ Los estudiantes que deseen realizar el seminario en Métodos Cuantitativos en el
 * Análisis discriminante
 * Regresión logística
 
-" SESION 5: Métodos Multivariantes Avanzados
+# SESION 5: Métodos Multivariantes Avanzados
 * Modelos de Ecuaciones Estructurales -SEM (Path Analysis)
 * Análisis Factorial Confirmatorio
 * Aspectos Avanzados en SEM
