@@ -8,5 +8,5 @@ La lista de videos de Youtube sobre Las [Bases de Algebra Lineal](https://www.yo
 El capítulo 2 de "Applied Multivariate Statistical Analysis" de Richard Johnson y Dean Wichern ofrece un breve repaso e introducción sobre cómo se utiliza el álgebra lineal en estadística. Los problemas del final del capítulo ayudarán a practicar para facilitar la familiaridad con las operaciones y propiedades básicas de las matrices; las respuestas pueden comprobarse usando R una vez que tenga una familiaridad básica con la programación en R.
 
 ## Material de referencia
-El libro "[Matrix Cookbook](https://www.math.uwaterloo.ca/~hwolkowi/matrixcookbook.pdf)" es útil para consultar las definiciones y propiedades básicas de las matrices cuando sea necesario. No se preocupe por que el contenido global del libro no le resulte familiar; las identidades del capítulo 1 son suficientes para la mayoría aplicaciones en este curso.
+El libro [Matrix Cookbook](https://www.math.uwaterloo.ca/~hwolkowi/matrixcookbook.pdf) es útil para consultar las definiciones y propiedades básicas de las matrices cuando sea necesario. No se preocupe por que el contenido global del libro no le resulte familiar; las identidades del capítulo 1 son suficientes para la mayoría aplicaciones en este curso.
 
