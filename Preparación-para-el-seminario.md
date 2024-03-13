@@ -14,8 +14,8 @@ Los estudiantes que deseen realizar el seminario en Métodos Cuantitativos en el
 
 # SESION 2: Técnicas de interdependencia
 
-###* Análsis Factorial Exploratorio
-###* Análisis de Clúster
+### * Análsis Factorial Exploratorio
+### * Análisis de Clúster
 
 # SESION 3: Técnicas de dependencia - Resultado Métrico
 ###* Análisis de regresión múltiple
